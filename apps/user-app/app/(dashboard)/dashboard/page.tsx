@@ -1,3 +1,3 @@
 export default function () {
-  return <div>Dashboard's</div>;
+  return <div>Dashboar</div>;
 }
